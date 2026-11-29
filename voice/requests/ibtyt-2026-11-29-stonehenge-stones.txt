@@ -1,9 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 0.95
-01|Stonehenge's giant stones. How heavy is one?
-02|A big one weighs about twenty-five tonnes. That's four elephants!
-03|The smaller bluestones came from Wales, about two hundred twenty-five kilometres away.
-04|But the six-tonne Altar Stone came from northern Scotland.
-05|At least seven hundred fifty kilometres. More than three times farther!
-06|And it got here about four and a half thousand years ago.
