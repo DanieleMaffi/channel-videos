@@ -1,9 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 0.95
-01|The very first airplane flight. Was it shorter than a jet's wings?
-02|In nineteen oh three, it flew just thirty-seven metres, in twelve seconds.
-03|Today's biggest airliner has wings about eighty metres wide. That first flight fits on them twice.
-04|In those same twelve seconds, a cruising jet covers about three kilometres.
-05|And just sixty-six years after that first hop,
-06|people walked on the Moon, three hundred eighty-four thousand kilometres away.
