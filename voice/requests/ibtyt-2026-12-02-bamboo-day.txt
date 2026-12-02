@@ -1,0 +1,9 @@
+engine: elevenlabs
+voices: Chris
+speed: 0.95
+01|What grows almost a meter in a single day?
+02|Bamboo! Up to ninety-one centimeters in one day.
+03|That's nearly four centimeters every hour.
+04|Your fingernails grow about three and a half millimeters a month.
+05|So this bamboo grows about eight thousand times faster.
+06|To match one bamboo day, your nails would need twenty-two years!
