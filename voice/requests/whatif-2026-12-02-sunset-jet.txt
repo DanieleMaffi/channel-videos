@@ -1,0 +1,10 @@
+engine: elevenlabs
+voices: Chris
+speed: 0.95
+01|What if you chased the sunset in a jet?
+02|At the equator, the sunset races west at sixteen hundred and seventy kilometers an hour.
+03|A jet does about nine hundred. The Sun still sets.
+04|So fly north. At sixty degrees, sunset slows to about eight hundred and thirty five.
+05|Now the jet keeps up. An endless sunset!
+06|Go supersonic, at twenty one hundred and eighty, and the Sun rises in the west!
+07|All the way around the world, and home in time for one more sunset.
