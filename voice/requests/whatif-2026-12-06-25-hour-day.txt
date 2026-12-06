@@ -1,9 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 0.95
-01|What if you sat and waited... for a twenty-five hour day?
-02|The Moon's tides work like a tiny brake on Earth's spin.
-03|Every century, a day gets about one point eight milliseconds longer.
-04|So one whole extra hour takes about two hundred million years!
-05|He finally gets his twenty-fifth hour... and spends it on a nap.
-06|Maybe just set an alarm.
