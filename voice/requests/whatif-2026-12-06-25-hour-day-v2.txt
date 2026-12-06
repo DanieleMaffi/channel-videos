@@ -1,0 +1,10 @@
+engine: elevenlabs
+voices: Chris
+speed: 0.95
+01|What if you sat on a bench and waited... for a twenty-five hour day?
+02|Here's the thing: the Moon's tides act like a tiny brake on Earth's spin.
+03|One point four billion years ago, a day lasted only about eighteen point seven hours.
+04|Today, every century, a day gets about one point eight milliseconds longer.
+05|So for one whole extra hour, you'd wait about two hundred million years!
+06|He finally gets his twenty-fifth hour... and spends the whole thing napping.
+07|Next time, maybe just set an alarm.
