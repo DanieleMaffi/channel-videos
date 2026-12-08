@@ -1,0 +1,10 @@
+engine: elevenlabs
+voices: Chris
+speed: 0.95
+01|What if you grew like a baby blue whale?
+02|A baby blue whale gains about ninety kilos, every single day.
+03|That's about three point seven kilos every hour!
+04|A human baby? Just thirty grams a day.
+05|So after one week, you'd weigh about seven hundred kilos.
+06|And a newborn whale still outweighs you, at two and a half tonnes!
+07|Maybe just one glass of milk, then.
