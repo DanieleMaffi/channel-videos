@@ -1,9 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 0.95
-01|What if you lived as long as a Greenland shark?
-02|The oldest one measured was about three hundred ninety two years old.
-03|And it grows less than one centimeter a year.
-04|It only becomes a grown up at around one hundred fifty.
-05|Cruising speed? Just one point two kilometers per hour.
-06|So, three hundred ninety two candles. Make a wish!
