@@ -1,9 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 0.95
-01|What if you melted the Eiffel Tower into one flat sheet?
-02|It stands three hundred and thirty metres tall.
-03|And its frame is seven thousand three hundred tonnes of iron.
-04|Spread over its own base, that iron would be just six centimetres thick.
-05|Now shrink the tower to the height of a sheet of paper.
-06|It would weigh about five grams. The same as the paper!
