@@ -1,0 +1,9 @@
+engine: elevenlabs
+voices: Chris
+speed: 0.95
+01|What if you lived inside one single drop of water?
+02|Up in a cloud, you'd only stay about nine days.
+03|Then you rain into the ocean, and stay there about three thousand years!
+04|That's over a hundred thousand times longer than in the sky.
+05|But snow onto Antarctica? Some ice there is six million years old!
+06|Okay. Maybe just stay in the cloud.
