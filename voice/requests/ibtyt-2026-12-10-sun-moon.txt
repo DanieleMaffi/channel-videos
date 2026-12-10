@@ -1,8 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 0.95
-01|The Sun and the Moon look the same size. But are they?
-02|Line up Earths across the Sun, and you need one hundred and nine.
-03|With Moons? About four hundred.
-04|But the Sun is also about three hundred and ninety times farther away.
-05|So from here, the Moon covers it almost exactly. A total eclipse!
