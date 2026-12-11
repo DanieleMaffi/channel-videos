@@ -1,0 +1,8 @@
+engine: elevenlabs
+voices: Chris
+speed: 0.95
+01|How far would all the roads of ancient Rome stretch?
+02|A new map counts about three hundred thousand kilometers of them.
+03|Walking nonstop, you would need about seven years.
+04|Laid end to end, they would wrap around the Earth seven and a half times.
+05|Or take you seventy-eight percent of the way to the Moon!
