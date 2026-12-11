@@ -1,10 +1,10 @@
 {
- "left": 5703,
+ "left": 5272,
  "limit": 10000,
  "reset_unix": 1798926475,
- "checked_at": "2026-12-11 08:36 UTC",
+ "checked_at": "2026-12-11 08:39 UTC",
  "used": {
-  "whatif": 2284,
+  "whatif": 2715,
   "ibtyt": 2013
  },
  "budgets": {}
