@@ -1,0 +1,8 @@
+engine: elevenlabs
+voices: Chris
+speed: 0.95
+01|Woolly mammoths and the Great Pyramid. Which came first?
+02|The Great Pyramid of Giza was finished about four thousand five hundred years ago.
+03|Most mammoths had vanished long before that, about ten thousand years ago.
+04|But one last herd survived on Wrangel Island, in the Arctic, until about four thousand years ago.
+05|So mammoths were still alive about five hundred years after the pyramid was built!
