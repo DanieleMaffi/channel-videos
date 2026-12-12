@@ -1,9 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 0.95
-01|All the hair on your head... how far does it grow in a year?
-02|One hair grows just zero point three five millimetres a day.
-03|But you have about a hundred thousand of them.
-04|Together, that's thirty-five metres of hair every day. About three buses long!
-05|In one year, that's almost thirteen kilometres of hair.
-06|One point four Mount Everests!
