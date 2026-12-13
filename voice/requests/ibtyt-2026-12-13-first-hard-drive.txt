@@ -1,0 +1,9 @@
+engine: elevenlabs
+voices: Chris
+speed: 0.95
+01|Your tiny memory card, versus the very first hard drive.
+02|In nineteen fifty-six, it was taller than a person, and held just three point seven five megabytes.
+03|Today, a one terabyte card holds a million megabytes.
+04|To match it, you would need about two hundred sixty-seven thousand of those giant drives.
+05|Lined up side by side, they would stretch about four hundred kilometers.
+06|That's nearly ten marathons of hard drives, on your fingertip.
