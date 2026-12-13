@@ -1,9 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 0.95
-01|What if your tongue worked like a chameleon's?
-02|Scaled to your height, it would shoot out about four point four meters!
-03|It speeds up like going from zero to ninety-seven kilometers per hour in a hundredth of a second.
-04|That's two hundred sixty-four g! Astronauts at launch feel about three.
-05|Oops. Wrong snack.
-06|Next time, maybe just ask for the cookie.
