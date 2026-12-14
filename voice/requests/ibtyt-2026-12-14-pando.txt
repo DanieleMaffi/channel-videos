@@ -1,0 +1,8 @@
+engine: elevenlabs
+voices: Chris
+speed: 0.95
+01|This whole forest is actually one single tree.
+02|Over forty thousand trunks, all growing from the same roots.
+03|It covers about sixty football pitches.
+04|And it weighs about six thousand tonnes.
+05|That's as much as forty of the biggest blue whales!
