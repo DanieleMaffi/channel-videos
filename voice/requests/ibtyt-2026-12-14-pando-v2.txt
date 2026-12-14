@@ -1,9 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 0.95
-01|This whole forest is actually one single tree.
-02|It's a quaking aspen in Utah called Pando, with over forty thousand trunks.
-03|Underground, every single one grows from the same root system.
-04|Together, they cover about sixty football pitches.
-05|And the whole thing weighs about six thousand tonnes.
-06|That's as much as forty of the biggest blue whales!
