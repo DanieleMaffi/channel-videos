@@ -1,9 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 0.95
-01|A marathon in under two hours. How fast is that, really?
-02|The course is forty-two kilometres. About four hundred football pitches, end to end.
-03|The world record: one hour, fifty-nine minutes, thirty seconds.
-04|That is twenty-one kilometres an hour. For two hours straight.
-05|So every hundred metres takes about seventeen seconds.
-06|Now run that sprint four hundred and twenty-two times. Without stopping.
