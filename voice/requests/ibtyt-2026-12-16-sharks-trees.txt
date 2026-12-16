@@ -1,9 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 0.95
-01|Sharks are older than trees. Wait, really?
-02|Our species has been around for about three hundred thousand years.
-03|The first dinosaurs showed up about two hundred thirty million years ago.
-04|Sharks? About four hundred fifty million years. That's fifteen hundred times longer than us.
-05|And the very first trees grew only about three hundred eighty five million years ago.
-06|So sharks were swimming sixty five million years before any tree existed.
