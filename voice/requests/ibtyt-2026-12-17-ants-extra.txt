@@ -1,4 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 0.95
-01|And that is on the low side, because underground ants are hard to count.
