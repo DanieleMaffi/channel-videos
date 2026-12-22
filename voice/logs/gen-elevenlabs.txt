@@ -1,5 +1,5 @@
-generating whatif-2026-12-20-bamboo-nap elevenlabs-Chris
+generating ibtyt-2026-12-22-card-shuffle elevenlabs-Chris
 available voices: Adam - Dominant, Firm, Alice - Clear, Engaging Educator, Bella - Professional, Bright, Warm, Bill - Wise, Mature, Balanced, Brian - Deep, Resonant and Comforting, Callum - Husky Trickster, Charlie - Deep, Confident, Energetic, Chris - Charming, Down-to-Earth, Daniel - Steady Broadcaster, Eric - Smooth, Trustworthy, George - Warm, Captivating Storyteller, Harry - Fierce Warrior, Jessica - Playful, Bright, Warm, Laura - Enthusiast, Quirky Attitude, Liam - Energetic, Social Media Creator, Lily - Velvety Actress, Matilda - Knowledgable, Professional, River - Relaxed, Neutral, Informative, Roger - Laid-Back, Casual, Resonant, Sarah - Mature, Reassuring, Confident, Will - Relaxed Optimist
-credits left: 120, this request needs about 466
-FAILED whatif-2026-12-20-bamboo-nap elevenlabs-Chris RuntimeError('not enough ElevenLabs credits (120 left, 466 needed)')
+credits left: 120, this request needs about 440
+FAILED ibtyt-2026-12-22-card-shuffle elevenlabs-Chris RuntimeError('not enough ElevenLabs credits (120 left, 440 needed)')
 jobs done: 0
