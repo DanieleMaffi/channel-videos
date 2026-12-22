@@ -1,0 +1,9 @@
+engine: elevenlabs
+voices: Chris
+speed: 0.95
+01|Shuffle a deck of cards. Has anyone, ever, held this exact order?
+02|Just ten cards can line up in three point six million ways.
+03|All fifty two cards? That number is sixty eight digits long.
+04|It beats the number of atoms in the whole Earth.
+05|Shuffle once a second since the Big Bang, and you only reach eighteen digits.
+06|So a good shuffle is almost certainly brand new in history.
