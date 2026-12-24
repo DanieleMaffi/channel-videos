@@ -1,8 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 0.95
-01|If you could fold paper forty-two times, how thick would it be?
-02|Every fold doubles it. Ten folds? About ten centimetres.
-03|Twenty-three folds, and it beats the world's tallest building.
-04|Thirty folds, and it pokes past the edge of space.
-05|And forty-two folds... it reaches past the Moon.
