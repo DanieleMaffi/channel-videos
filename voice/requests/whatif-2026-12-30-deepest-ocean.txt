@@ -1,9 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 0.95
-01|What if you sank to the deepest spot in the ocean?
-02|Below one thousand meters, the sunlight is gone. Total darkness.
-03|The bottom is almost eleven kilometers down!
-04|Down here, the water pushes about eleven hundred times harder than air.
-05|That's like a one tonne weight on every fingernail!
-06|And your foam cup? Squeezed tiny!
