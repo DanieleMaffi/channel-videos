@@ -1,6 +1,0 @@
-engine: elevenlabs
-voices: Chris
-speed: 1.05
-context: yes
-words: yes
-01|{hook} This wave beat a skyscraper.
