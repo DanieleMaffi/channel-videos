@@ -7,6 +7,7 @@
 #   refs: turbo   (chatterbox: Chatterbox-Turbo's own voice)
 #   voices: George, Brian, ...   (elevenlabs: voice names from the account, or voice ids)   speed: 1.0 (elevenlabs, 0.7-1.2)
 #   model: eleven_multilingual_v2 (default) or an expressive model (eleven_v3...)   context: yes (elevenlabs: neighbouring lines as context)
+#   words: yes (elevenlabs: also writes <id>.words.json, when every word is spoken)
 #   line moods (elevenlabs): 01|{hook} text   with hook, fact, build, wow, fun
 #   exaggeration: 0.5   (chatterbox: expressiveness 0.25-1.0)
 #   cfg: 0.5   (chatterbox: lower = slower, more deliberate pacing; 0.3 is calm)
@@ -154,7 +155,7 @@ def save_status(left, limit, reset, spent=0):
     return st
 
 el_voices = None
-def run_elevenlabs(lines, outdir, voice, speed, model='eleven_multilingual_v2', context=False):
+def run_elevenlabs(lines, outdir, voice, speed, model='eleven_multilingual_v2', context=False, timed=False):
     expressive = not model.startswith(('eleven_multilingual', 'eleven_turbo', 'eleven_flash', 'eleven_monolingual'))
     # ElevenLabs (paid service; free plan = non-commercial, credit "elevenlabs.io"). The key comes ONLY from the
     # GitHub secret ELEVENLABS_API_KEY; it is never printed or written anywhere.
@@ -212,7 +213,22 @@ def run_elevenlabs(lines, outdir, voice, speed, model='eleven_multilingual_v2', 
                 if nxt: body['next_text'] = nxt
         mp3 = os.path.join(outdir, f'{i}.mp3')
         try:
-            open(mp3, 'wb').write(call(f'https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=mp3_44100_128', body))
+            r = None
+            if timed:
+                # the same audio plus when every character is spoken: {id}.words.json = [[word, start s, end s], ...]
+                import base64
+                try:
+                    r = json.loads(call(f'https://api.elevenlabs.io/v1/text-to-speech/{vid}/with-timestamps?output_format=mp3_44100_128', body))
+                except urllib.error.HTTPError as e:
+                    print('no timed audio (HTTP', e.code, '), using the plain endpoint', flush=True)
+            if r:
+                open(mp3, 'wb').write(base64.b64decode(r['audio_base64']))
+                try:
+                    json.dump(words_of(r['alignment']), open(os.path.join(outdir, f'{i}.words.json'), 'w'))
+                except Exception as e:
+                    print('no word times for', i, repr(e), flush=True)
+            else:
+                open(mp3, 'wb').write(call(f'https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=mp3_44100_128', body))
         except urllib.error.HTTPError as e:
             raise RuntimeError(f'ElevenLabs HTTP {e.code}: {e.read()[:300]!r}')
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mp3, '-ar', '44100', '-ac', '1', os.path.join(outdir, f'{i}.wav')], check=True)
@@ -220,6 +236,18 @@ def run_elevenlabs(lines, outdir, voice, speed, model='eleven_multilingual_v2', 
     if left is not None:
         spent = sum(len(t) for _, t in clean)
         save_status(left - spent, limit, reset, spent)
+
+def words_of(al):
+    out, w, a, b = [], '', 0, 0
+    for c, s, e in zip(al['characters'], al['character_start_times_seconds'], al['character_end_times_seconds']):
+        if c.isspace():
+            if w: out.append([w, round(a, 3), round(b, 3)])
+            w = ''
+        else:
+            if not w: a = s
+            w += c; b = e
+    if w: out.append([w, round(a, 3), round(b, 3)])
+    return out
 
 # Delivery per line: a line may start with a mood in braces, e.g. "03|{wow} Thirty Earths!".
 #   hook = curious question, fact = calm and clear, build = rising tension, wow = excited payoff, fun = playful
@@ -307,7 +335,7 @@ for req in sorted(glob.glob('voice/requests/*.txt')):
             elif eng == 'orpheus':
                 run_orpheus(lines, outdir, arg)
             elif eng == 'elevenlabs':
-                run_elevenlabs(lines, outdir, arg, float(meta.get('speed', '1.0')), meta.get('model', 'eleven_multilingual_v2'), meta.get('context', 'no').lower() in ('yes', 'true', '1'))
+                run_elevenlabs(lines, outdir, arg, float(meta.get('speed', '1.0')), meta.get('model', 'eleven_multilingual_v2'), meta.get('context', 'no').lower() in ('yes', 'true', '1'), meta.get('words', 'no').lower() in ('yes', 'true', '1'))
             done += 1
         except Exception as e:
             print('FAILED', name, sub, repr(e), flush=True)
